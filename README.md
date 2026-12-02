@@ -1,6 +1,6 @@
 # RustComp
 
-**Stop wasting time waiting for Rust to compile.**
+**Stop wasting time waiting for Rust compile.**
 
 A lightweight CLI wrapper around `cargo` built for AI coding agents and automated workflows. Instead of guessing sleep durations or polling build status, `rustcomp` executes your `cargo` command, waits for exact completion, filters out noisy dependency logs, and returns a concise, actionable summary the moment the build finishes.
 
